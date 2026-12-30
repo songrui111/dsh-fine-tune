@@ -5,6 +5,19 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.7.2] - 2026-12-30
+
+### Fixed
+
+- Support DSH 0.4.1-alpha.1 by explicitly accepting Schemastery 3.21.1-alpha.1 in peer dependencies. Existing stable ranges are preserved.
+- Add regression checks for DSH 0.4.0-rc.2 and 0.4.1-alpha.1, including a read-only train_check memory estimate.
+
+### 兼容性修复
+
+支持 DSH 0.4.1-alpha.1 的预发布依赖，保留旧版兼容范围和 0.4.0-rc.2 回归测试。
+
+## Earlier changes
+
 ### Added
 
 - **Remote training over SSH.** A run can execute on another machine's GPU.
