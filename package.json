@@ -45,7 +45,7 @@
     "dsh": ">=0.1.7-rc.2"
   },
   "peerDependencies": {
-    "@deepseek-ai/schemastery": ">=3.18.0"
+    "@deepseek-ai/schemastery": ">=3.18.0 || 3.21.1-alpha.1"
   },
   "scripts": {
     "test": "node test/unit.mjs && node test/host.mjs && node test/client.mjs",
