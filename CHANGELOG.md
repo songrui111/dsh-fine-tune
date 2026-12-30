@@ -5,6 +5,12 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.7.3] - 2026-12-30
+
+### Fixed
+
+- Link npm metadata to the source repository so the DSH community catalog can verify the package.
+
 ## [0.7.2] - 2026-12-30
 
 ### Fixed
